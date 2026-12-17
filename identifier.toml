@@ -1,0 +1,30 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "as-saudiyah-raqm-al-huwiyah-al-wataniyah"
+crate = "as-saudiyah-raqm-al-huwiyah-al-wataniyah"
+owner_team = "publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["108765432", "length"],
+    ["10876543x2", "characters"],
+]
+
+[country]
+name = "المملكة العربية السعودية (Al-Mamlaka Al-ʿArabiyya As-Suʿūdiyya)"
+name_en = "Saudi Arabia"
+iso = "SA"
+
+[identifier]
+name = "رقم الهوية الوطنية (Raqm Al-Huwiyah Al-Wataniyah)"
+name_en = "National Identification Number"
+reference_title = "National identity card"
+reference_url = "https://en.wikipedia.org/wiki/National_identity_card"
+description = "Ten digits. The first digit is 1 for a Saudi citizen and 2 for a resident (the iqama number), and the last digit is a check digit under the Luhn algorithm: counting from the right, every second digit is doubled (subtracting 9 when the result exceeds 9), and the total must be a multiple of 10."
+where_found = "Printed on the National ID Card for citizens and on the iqama residence permit for residents, and used for Absher, Tawakkalna and health-service sign-in."
+format = "Ten digits. The first digit is 1 for a Saudi citizen and 2 for a resident (the iqama number), and the last digit is a check digit under the Luhn algorithm: counting from the right, every second digit is doubled (subtracting 9 when the result exceeds 9), and the total must be a multiple of 10."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateAsSaudiyahRaqmAlHuwiyahAlWataniyah"

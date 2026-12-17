@@ -1,0 +1,57 @@
+{
+  "identifier": "as-saudiyah-raqm-al-huwiyah-al-wataniyah",
+  "crate": "as-saudiyah-raqm-al-huwiyah-al-wataniyah",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "1000000008",
+      "expected": "Ok",
+      "compact": "1000000008"
+    },
+    {
+      "id": "TV-2",
+      "input": "108765432",
+      "expected": "Length",
+      "compact": "108765432"
+    },
+    {
+      "id": "TV-3",
+      "input": "10876543x2",
+      "expected": "Characters",
+      "compact": "10876543x2"
+    },
+    {
+      "id": "TV-4",
+      "input": "0000000008",
+      "expected": "Structure",
+      "compact": "0000000008"
+    },
+    {
+      "id": "TV-5",
+      "input": "2000000008",
+      "expected": "Checksum",
+      "compact": "2000000008"
+    },
+    {
+      "id": "TV-6",
+      "input": "§000000008",
+      "expected": "Characters",
+      "compact": "§000000008"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "1000000008",
+      "compact": "1000000008"
+    }
+  ]
+}

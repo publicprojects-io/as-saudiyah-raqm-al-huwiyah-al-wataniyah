@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identity card](https://en.wikipedia.org/wiki/National_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-c`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-c/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-c/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-c/spec/index.md) |
-| C++ | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-cpp`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-cpp/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-cpp/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-cpp/spec/index.md) |
-| C# | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-csharp`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-csharp/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-csharp/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-csharp/spec/index.md) |
-| Elixir | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-elixir`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-elixir/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-elixir/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-elixir/spec/index.md) |
-| Go | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-go`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-go/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-go/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-go/spec/index.md) |
-| Java | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-java`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-java/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-java/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-java/spec/index.md) |
-| JavaScript | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-javascript`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-javascript/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-javascript/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-javascript/spec/index.md) |
-| Kotlin | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-kotlin`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-kotlin/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-kotlin/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-kotlin/spec/index.md) |
-| PHP | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-php`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-php/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-php/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-php/spec/index.md) |
-| Python | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-python`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-python/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-python/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-python/spec/index.md) |
-| Ruby | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-ruby`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-ruby/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-ruby/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-ruby/spec/index.md) |
-| Rust | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-rust`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-rust/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-rust/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-rust/spec/index.md) |
-| Swift | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-swift`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-swift/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-swift/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-swift/spec/index.md) |
-| TypeScript | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-typescript`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-typescript/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-typescript/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-typescript/spec/index.md) |
-| Zig | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah-zig`](as-saudiyah-raqm-al-huwiyah-al-wataniyah-zig/) | [README](as-saudiyah-raqm-al-huwiyah-al-wataniyah-zig/README.md) | [spec](as-saudiyah-raqm-al-huwiyah-al-wataniyah-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah`](https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah),
+administered by the `publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
