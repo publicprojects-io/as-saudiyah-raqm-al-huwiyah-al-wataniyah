@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (Saudi Arabia)"
 identifier: as-saudiyah-raqm-al-huwiyah-al-wataniyah
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number — رقم الهوية الوطنية (Raqm Al-Huwiyah Al-Wataniyah) |
 | Country | Saudi Arabia (المملكة العربية السعودية (Al-Mamlaka Al-ʿArabiyya As-Suʿūdiyya)), ISO 3166 code `SA` |
 | Slug | `as-saudiyah-raqm-al-huwiyah-al-wataniyah` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`as-saudiyah-raqm-al-huwiyah-al-wataniyah`](https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah/tree/main/implementations/rust) (Rust) |
 

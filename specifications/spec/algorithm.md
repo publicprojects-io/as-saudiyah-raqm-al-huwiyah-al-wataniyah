@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (Saudi Arabia)"
 identifier: as-saudiyah-raqm-al-huwiyah-al-wataniyah
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -151,5 +151,5 @@ function luhn_valid(digits):
 
 ## Source
 
-The reference implementation is section `as-saudiyah-raqm-al-huwiyah-al-wataniyah` of `generator/defs/as-saudiyah-raqm-al-huwiyah-al-wataniyah/defs/rust.rs` in the Rust
+The reference implementation is section `as-saudiyah-raqm-al-huwiyah-al-wataniyah` of `as-saudiyah-raqm-al-huwiyah-al-wataniyah/defs/rust.rs` in the Rust
 generator, emitted as the crate [`as-saudiyah-raqm-al-huwiyah-al-wataniyah`](https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah/tree/main/implementations/rust).

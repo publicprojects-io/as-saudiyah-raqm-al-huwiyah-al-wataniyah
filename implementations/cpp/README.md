@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::as_saudiyah_
 include(FetchContent)
 FetchContent_Declare(as_saudiyah_raqm_al_huwiyah_al_wataniyah
   GIT_REPOSITORY https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(as_saudiyah_raqm_al_huwiyah_al_wataniyah)
 target_link_libraries(your_target PRIVATE publicprojects::as_saudiyah_raqm_al_huwiyah_al_wataniyah)

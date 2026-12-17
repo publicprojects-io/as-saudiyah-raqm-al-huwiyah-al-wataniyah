@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `as_saudiyah_raqm_al_huwiyah_al_wataniyah`:
 
 ```sh
-zig fetch --save=as_saudiyah_raqm_al_huwiyah_al_wataniyah https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah/releases/download/implementations/zig/v0.1.0/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-zig-0.1.0.tar.gz
+zig fetch --save=as_saudiyah_raqm_al_huwiyah_al_wataniyah https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah/releases/download/implementations/zig/v0.1.1/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:
